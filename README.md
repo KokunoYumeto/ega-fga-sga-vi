@@ -56,7 +56,9 @@ Mọi ấn bản EGA, FGA và SGA của dự án được liệt kê tại [ega-
 
 ### FGA
 
-Ấn bản ngày 24 tháng 10 năm 2026; mỗi bản đọc có một tệp LaTeX trực tiếp và một gói đầy đủ các tệp nguồn.
+Đợt hiệu đính ngày 2 tháng 12 năm 2026, đối chiếu từng trang với bản tiếng Pháp đã hiệu đính và với bản quét, kèm phụ lục 348 chỗ sửa lỗi của bản in: [bản hiệu đính, PDF](https://github.com/KokunoYumeto/ega-fga-sga-vi/releases/download/v2026-12-02-fga/FGA_vi_CURRENT_2026-12-02.pdf) (163 trang) · [bản theo bản in, PDF](https://github.com/KokunoYumeto/ega-fga-sga-vi/releases/download/v2026-12-02-fga/FGA_vi_DIPLOMATIC_2026-12-02.pdf) (141 trang) · [nguồn LaTeX](https://github.com/KokunoYumeto/ega-fga-sga-vi/releases/download/v2026-12-02-fga/FGA_vi_sources_2026-12-02.zip) · [hồ sơ](https://github.com/KokunoYumeto/ega-fga-sga-vi/releases/download/v2026-12-02-fga/FGA_PTBR_VI_records_2026-12-02.zip) ([ghi chú phát hành](https://github.com/KokunoYumeto/ega-fga-sga-vi/releases/tag/v2026-12-02-fga)).
+
+Ấn bản trước, ngày 24 tháng 10 năm 2026; mỗi bản đọc có một tệp LaTeX trực tiếp và một gói đầy đủ các tệp nguồn.
 
 - [Bản hiệu đính, PDF](https://github.com/KokunoYumeto/ega-fga-sga-vi/releases/download/v2026-10-24-fga.1/00_FGA_vi_CURRENT_READER.pdf) ·
   [nguồn LaTeX](editions/FGA_CUMULATIVE_CURRENT/README.md)
