@@ -3,8 +3,8 @@
 Bản dịch tiếng Việt các tác phẩm của Alexander Grothendieck: toàn bộ *Fondements de la géométrie algébrique* (FGA,
 *Nền tảng hình học đại số*), gồm tám bài trình bày tại Séminaire Bourbaki giai đoạn 1957–1962 (số 149, 182, 190,
 195, 212, 221, 232 và 236), các đính chính, bổ sung và bình luận năm 1962; và một phần *Éléments de géométrie
-algébrique* (EGA, *Cơ sở hình học đại số*), viết với sự cộng tác của Jean Dieudonné: trọn EGA III phần thứ nhất,
-EGA II và Chương I của EGA I (dạng nguồn LaTeX), cùng một số mục riêng lẻ của các phần khác. Kho này chưa có tập SGA
+algébrique* (EGA, *Cơ sở hình học đại số*), viết với sự cộng tác của Jean Dieudonné: trọn EGA III
+(phần thứ nhất và phần thứ hai), EGA II và Chương I của EGA I (dạng nguồn LaTeX), cùng một số mục riêng lẻ của các phần khác. Kho này chưa có tập SGA
 nào.
 
 ## Cách thực hiện
@@ -12,7 +12,9 @@ nào.
 Bản dịch, các hiệu chỉnh, biên tập và dàn trang do AI thực hiện. Bản dịch do các mô hình OpenAI Codex thực hiện
 (GPT-5.6 Sol và GPT-6.1 Sol, mức nỗ lực Ultra); GPT-6 Astra (mức nỗ lực Ultra) kiểm tra, hiệu chỉnh và lắp ráp. Với
 EGA III phần thứ nhất, việc tiếp nhận, dựng lại bản theo bản in, lắp ráp, sửa chữa và kiểm tra do GPT-5.6 Sol thực
-hiện.
+hiện. EGA III phần thứ hai do OpenAI Codex dịch vào tháng 9 năm 2026 (mức nỗ lực Ultra; hồ sơ còn lưu không ghi tên mô
+hình); Claude Opus 5.6 của Anthropic (mức nỗ lực high) hiệu đính vào tháng 12 năm 2026: so từng công thức với bản tiếng
+Pháp hiện hành bằng chương trình, đọc toàn văn một lần bên cạnh bản tiếng Pháp và dàn trang.
 
 Bản tiếng Pháp là nguồn chính. Bản tham khảo tiếng Anh: với FGA là bản dịch của Tim Hosgood, với EGA II là bản dịch
 của dự án ryankeleti/ega (xem «Nguồn và ghi công»). Nhiều phần có hai ấn bản riêng: bản hiệu đính, có các sửa chữa
@@ -75,6 +77,11 @@ Mọi ấn bản EGA, FGA và SGA của dự án được liệt kê tại [ega-
   ([PDF](https://github.com/KokunoYumeto/ega-fga-sga-vi/releases/download/v2026-09-23-preview.2/028_EGA_III1_VI_DIPLOMATIC_READER.pdf) ·
   [LaTeX](https://github.com/KokunoYumeto/ega-fga-sga-vi/releases/download/v2026-09-23-preview.2/029_EGA_III1_VI_DIPLOMATIC_READER.tex) ·
   [nguồn](https://github.com/KokunoYumeto/ega-fga-sga-vi/releases/download/v2026-09-23-preview.2/030_EGA_III1_VI_DIPLOMATIC_READER_SOURCE.zip)).
+- EGA III, phần thứ hai (Chương III, §§6–7; chỉ mục, mục lục, đính chính và bổ sung), 23 tháng 12 năm 2026: bản hiện
+  hành, 76 trang
+  ([PDF](https://github.com/KokunoYumeto/ega-fga-sga-vi/releases/download/v2026-12-23-ega-iii2/EGA_III2_VI_CURRENT_READER.pdf) ·
+  [LaTeX](https://github.com/KokunoYumeto/ega-fga-sga-vi/releases/download/v2026-12-23-ega-iii2/EGA_III2_VI_CURRENT_READER.tex) ·
+  [nguồn](https://github.com/KokunoYumeto/ega-fga-sga-vi/releases/download/v2026-12-23-ega-iii2/EGA_III2_VI_CURRENT_READER_SOURCE.zip)).
 - EGA II (§§1–8, thư mục, bảng tra, mục lục và đính chính), nguồn LaTeX:
   [bản hiệu đính](editions/EGA_II_current/README.md) · [bản ngoại giao](editions/EGA_II_diplomatic/README.md).
 - EGA I, Chương I (§§1–10 và bảng tra), nguồn LaTeX: [bản hiệu đính](editions/EGA_I_chapter_I_current/README.md).
