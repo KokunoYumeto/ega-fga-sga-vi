@@ -32,8 +32,7 @@ EGA:
 - Tiếng Pháp: [ega-fr](https://github.com/KokunoYumeto/ega-fr): bản chép lại đầy đủ văn bản in, gồm bản ngoại giao và
   bản hiệu đính.
 - Tiếng Anh: [ega-en](https://github.com/KokunoYumeto/ega-en): bản dịch đầy đủ (lời giới thiệu, Chương 0–IV).
-- Tiếng Tây Ban Nha: [ega-fga-es](https://github.com/KokunoYumeto/ega-fga-es): EGA II, EGA III và EGA IV phần 3, 4;
-  của EGA IV phần 1, chỉ Chương 0.
+- Tiếng Tây Ban Nha: [ega-fga-es](https://github.com/KokunoYumeto/ega-fga-es): bản dịch đầy đủ (lời giới thiệu, Chương 0–IV).
 - Tiếng Bồ Đào Nha (Brasil): [ega-fga-sga-pt-br](https://github.com/KokunoYumeto/ega-fga-sga-pt-br): EGA II, EGA III
   phần thứ nhất, EGA IV phần thứ ba và Chương I của EGA I; các phần khác chỉ có mục riêng lẻ.
 - Tiếng Hàn: [ega-ko](https://github.com/KokunoYumeto/ega-ko): EGA I–III; của EGA IV phần 1, Chương 0 §§14–23 và
